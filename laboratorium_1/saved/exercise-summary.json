@@ -1,0 +1,14 @@
+{
+  "input_file": "/Users/lepszy_ludwik/project/data/exercise.csv",
+  "input_sha256": "95e9049fe9f1283ba65514c7060499d175deaa88cd8c582097ced4cceed6ed07",
+  "total_messages": 8,
+  "label_counts": {
+    "ham": 5,
+    "spam": 3
+  },
+  "runtime": {
+    "python_executable": "/Users/lepszy_ludwik/.local/bin/python3.12",
+    "python_version": "3.12.14",
+    "working_directory": "/Users/lepszy_ludwik/project"
+  }
+}
