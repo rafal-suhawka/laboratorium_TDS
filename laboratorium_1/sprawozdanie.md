@@ -1,6 +1,7 @@
 # Sprawozdanie — Laboratorium 1
 
 **Repozytorium:** https://github.com/rafal-suhawka/laboratorium_TDS/tree/main
+
 **Aplikacja:** OpenCode · **model:** `glm-5.3-flash` (`opencode-go`) · **wariant:** `default`
 
 ## 1. Jaki wynik zlecono, jakie zmiany były dozwolone i o jakie informacje do odbioru poproszono agenta?
